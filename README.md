@@ -618,7 +618,7 @@ style.css
 
 
 ## OUTPUT:
-<img width="630" height="757" alt="image" src="https://github.com/user-attachments/assets/c13c38a5-0ab4-4b6f-bfc9-c4c38493eb71" />
+
 
 
 
