@@ -619,8 +619,6 @@ style.css
 
 ## OUTPUT:
 <img width="630" height="757" alt="image" src="https://github.com/user-attachments/assets/c13c38a5-0ab4-4b6f-bfc9-c4c38493eb71" />
-<img width="630" height="757" alt="image" src="https://github.com/user-attachments/assets/54a39e4e-9824-4b2d-82ef-ee2c6ae42c1b" />
-<img width="675" height="802" alt="image" src="https://github.com/user-attachments/assets/546d3c47-d4da-497e-87f4-89b71ef3abc5" />
 
 
 
