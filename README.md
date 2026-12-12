@@ -618,7 +618,13 @@ style.css
 
 
 ## OUTPUT:
-![<img width="630" height="758" alt="Screenshot 2026-12-12 224902" src="https://github.com/user-attachments/assets/4a5390cb-3ced-4c86-aec8-c01c24eaf89b" />]
+```
+<img width="630" height="758" alt="Screenshot 2026-12-12 224902" src="https://github.com/user-attachments/assets/37b3df61-f84c-496f-9472-65c091be2136" />
+<img width="630" height="757" alt="Screenshot 2026-12-12 224943" src="https://github.com/user-attachments/assets/5fbe04a8-ca02-445a-a97c-eee69aa90223" />
+<img width="675" height="802" alt="Screenshot 2026-12-12 225028" src="https://github.com/user-attachments/assets/d2d7f95a-505f-4c97-a457-053002949dd1" />
+
+```
+
 
 
 
