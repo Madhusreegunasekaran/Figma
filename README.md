@@ -618,6 +618,7 @@ style.css
 
 
 ## OUTPUT:
+![<img width="630" height="758" alt="Screenshot 2026-12-12 224902" src="https://github.com/user-attachments/assets/4a5390cb-3ced-4c86-aec8-c01c24eaf89b" />]
 
 
 
